@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero" aria-labelledby="app-title">
+      <div>
+        <p class="eyebrow">Task Manager</p>
+        <h1 id="app-title">Plan the work. Track the progress.</h1>
+      </div>
+      <div class="stats" aria-label="Task summary">
+        <div>
+          <span id="total-count">0</span>
+          <small>Total</small>
+        </div>
+        <div>
+          <span id="pending-count">0</span>
+          <small>Pending</small>
+        </div>
+        <div>
+          <span id="completed-count">0</span>
+          <small>Done</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="task-panel" aria-label="Task controls">
+      <form class="task-form" id="task-form">
+        <label class="input-group">
+          <span>Task</span>
+          <input id="task-title" type="text" placeholder="Add a new task" autocomplete="off" required>
+        </label>
+
+        <label class="input-group">
+          <span>Due date</span>
+          <input id="task-date" type="date">
+        </label>
+
+        <label class="input-group">
+          <span>Priority</span>
+          <select id="task-priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+
+        <button class="primary-btn" type="submit">Add Task</button>
+      </form>
+
+      <div class="toolbar" aria-label="Search and filters">
+        <label class="search-box">
+          <span class="sr-only">Search tasks</span>
+          <input id="search-input" type="search" placeholder="Search tasks">
+        </label>
+
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="pending">Pending</button>
+          <button class="filter-btn" type="button" data-filter="completed">Completed</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="tasks-section" aria-labelledby="tasks-heading">
+      <div class="section-header">
+        <h2 id="tasks-heading">Tasks</h2>
+        <button class="ghost-btn" id="clear-completed" type="button">Clear completed</button>
+      </div>
+
+      <ul class="task-list" id="task-list" aria-live="polite"></ul>
+
+      <div class="empty-state" id="empty-state">
+        <div class="empty-icon" aria-hidden="true">✓</div>
+        <h3>No tasks found</h3>
+        <p>Add a task or adjust your search and filters.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

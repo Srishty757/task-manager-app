@@ -1,0 +1,16 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore IDE/editor folders
+.vscode/
+.idea/
+
+# Ignore node_modules if added later
+node_modules/
+
+# Ignore local history
+*.swp

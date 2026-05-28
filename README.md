@@ -22,6 +22,10 @@ git push -u origin main
 5. Under `Source`, choose `main` branch and `/ (root)` folder.
 6. Save. Your site will be published at `https://<your-username>.github.io/<repo-name>/`.
 
+Your GitHub Pages URL should be:
+
+`https://Srishty757.github.io/task-manager-app/`
+
 ## Notes
 
 - The app uses `localStorage` to persist tasks, filters, and form draft state.
